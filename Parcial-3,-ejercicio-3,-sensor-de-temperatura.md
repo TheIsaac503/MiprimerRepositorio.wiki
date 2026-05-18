@@ -15,6 +15,7 @@ for i in range(5):
     if i is 0:
         dato = int(input("Primera lectura: "))
         temperaturas.append(dato)
+
 #pero si es i la segunda vuelta pedir un segundo dato y guardalo 
     elif i is 1:
         dato = int(input("Segunda lectura: "))
@@ -23,10 +24,12 @@ for i in range(5):
     elif i is 2:
         dato = int(input("Tercera lectura: "))
         temperaturas.append(dato)
+
 #pero si es i la cuarta vuelta pedir un cuarto dato y guardalo
     elif i is 3:
         dato = int(input("Cuarta lectura: "))
         temperaturas.append(dato)
+
 #pero si es i la quinta vuelta pedir un quinto dato y guardalo
     elif i is 4:
         dato = int(input("Quinta lectura: "))
