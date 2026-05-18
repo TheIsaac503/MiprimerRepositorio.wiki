@@ -20,6 +20,7 @@ for i in range(5):
     elif i is 1:
         dato = int(input("Segunda lectura: "))
         temperaturas.append(dato)
+
 #pero si es i la tercera vuelta pedir un tercer dato y guardalo
     elif i is 2:
         dato = int(input("Tercera lectura: "))
